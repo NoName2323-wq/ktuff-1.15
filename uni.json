@@ -1,0 +1,41 @@
+{
+  "name": "PS5 Custom Payloads",
+  "payloads": [
+    {
+      "id": "kstuff-lite-dr",
+      "name": "Kstuff Lite (drakmor)",
+      "filename": "kstuff-1.15-dr-test3-stable.elf",
+      "url": "https://raw.githubusercontent.com/NoName2323-wq/ktuff-1.15/main/kstuff-1.15-dr-test3-stable.elf",
+      "description": "Kstuff Lite 1.15-dr-test3-stable for PS5 (FW 1.00-13.60) with A53 FPKG/PPR resume support and automount.",
+      "version": "1.15-dr-test3-stable",
+      "last_update": "2026-11-28",
+      "category": "Kernel Exploit",
+      "checksum": "6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5",
+      "author": "drakmor, EchoStretch, ArkSama, Fuuko",
+      "details_url": "https://raw.githubusercontent.com/NoName2323-wq/ktuff-1.15/main/README.md",
+      "source": "https://github.com/NoName2323-wq/ktuff-1.15"
+    },
+    {
+      "id": "ps-patch-system-prospero",
+      "name": "PS Patch System",
+      "filename": "patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/latest/download/patch-bundle-loader-prospero.elf",
+      "description": "App patching system for PS5 (FW 3.00-12.70). Hosts a local web UI on port 23900 to manage and apply XML game patches to eboot.bin and ELF/SELF files, and mounts /data in sandbox.",
+      "category": "Game Patches",
+      "author": "illusionyy",
+      "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/main/README.md",
+      "source": "https://github.com/illusionyy/ps-patch-system"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch (GTA VI)",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/latest/download/vi-patch.elf",
+      "description": "Game patches for GTA VI (PPSA38500 v01.002.001) on PS5: 60/40 FPS, 1080p, weather fix, close game fix (CE-108255-1), first person, skip intro and more. Configure in /data/vi-patch/vipatch.txt (do not use together with XML).",
+      "category": "Game Patches",
+      "author": "ZiZc3",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md",
+      "source": "https://github.com/ZiZc3/VI-Patch"
+    }
+  ]
+}
