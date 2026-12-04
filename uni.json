@@ -2,16 +2,16 @@
   "name": "PS5 Custom Payloads",
   "payloads": [
     {
-      "id": "kstuff-lite-dr",
-      "name": "Kstuff Lite (drakmor)",
-      "filename": "kstuff-1.15-dr-test3-stable.elf",
-      "url": "https://raw.githubusercontent.com/NoName2323-wq/ktuff-1.15/main/kstuff-1.15-dr-test3-stable.elf",
-      "description": "Kstuff Lite 1.15-dr-test3-stable for PS5 (FW 1.00-13.60) with A53 FPKG/PPR resume support and automount.",
-      "version": "1.15-dr-test3-stable",
-      "last_update": "2026-11-28",
+      "id": "kstuff-ng",
+      "name": "Kstuff NG",
+      "filename": "kstuff.elf",
+      "url": "https://raw.githubusercontent.com/NoName2323-wq/ktuff-1.15/main/kstuff.elf",
+      "description": "Kstuff NG for PS5 (FW 1.00-14.10). Installs the FPKG patch through the A53 mailbox, keeps FPKG mounts and callbacks alive across suspend/PPR resume, and includes the shellui kit-expiration and device-info patches.",
+      "version": "1.15",
+      "last_update": "2026-12-04",
       "category": "Kernel Exploit",
-      "checksum": "6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5",
-      "author": "drakmor, EchoStretch, ArkSama, Fuuko",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
+      "author": "EchoStretch, ArkSama, Fuuko, drakmor",
       "details_url": "https://raw.githubusercontent.com/NoName2323-wq/ktuff-1.15/main/README.md",
       "source": "https://github.com/NoName2323-wq/ktuff-1.15"
     },
@@ -25,17 +25,6 @@
       "author": "illusionyy",
       "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/main/README.md",
       "source": "https://github.com/illusionyy/ps-patch-system"
-    },
-    {
-      "id": "vi-patch",
-      "name": "VI-Patch (GTA VI)",
-      "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/latest/download/vi-patch.elf",
-      "description": "Game patches for GTA VI (PPSA38500 v01.002.001) on PS5: 60/40 FPS, 1080p, weather fix, close game fix (CE-108255-1), first person, skip intro and more. Configure in /data/vi-patch/vipatch.txt (do not use together with XML).",
-      "category": "Game Patches",
-      "author": "ZiZc3",
-      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md",
-      "source": "https://github.com/ZiZc3/VI-Patch"
     }
   ]
 }
