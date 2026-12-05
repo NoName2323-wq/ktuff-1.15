@@ -1,1 +1,1 @@
-# ktuff-1.15
+# ktuff-1.15 and kstuff-ng
